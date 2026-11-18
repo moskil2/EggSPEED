@@ -1,6 +1,13 @@
 # Changelog
 
 
+## v0.7.5 - 2026-11-18 (versionCode 114)
+- Battery: new "Battery capacity calculation" screen (button at the bottom of the Battery tab) - estimates the battery's real capacity from charge cycles. A cycle starts when the Cockpit is opened with a full battery and ends at the next full charge; the charge level is read from the resting voltage. Cycles shallower than 20%, or with riding without the app, are listed but not used. Shows the estimate (Wh ± range, Ah), the cycle history and a "Copy to CAPACITY" button. Off by default.
+- Battery SAG Measurement moved from the menu to a button at the bottom of the Battery tab; Back returns to Battery.
+- Battery: the yellow info box at the top is collapsed by default - tap to expand.
+- Disconnecting no longer resets settings to defaults until the next app start (units, PROTECT, Cockpit options, TRIP options, STREET/RACE, BT button, SAG result, profiles).
+- The km/h / mph choice is now saved and kept after restarting the app.
+
 ## v0.7.4 - 2026-11-01 (versionCode 113)
 - Connect: the Disconnect button now turns off the light and sets the assist level to 0 (sent twice, 1 s apart) before closing the connection - it takes about 2 s. On BBS-FW with Lights, or PASx Light at level x, the light command is skipped because there it switches Normal/Sport.
 
