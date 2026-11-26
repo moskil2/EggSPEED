@@ -304,6 +304,8 @@ Roughly, from the bottom up:
 
 ## Code size
 
+As of v0.7.8: about 29,000 lines of Kotlin across 90 source files, including roughly 1,800 lines of tests.
+
 As of v0.5.8: about 21,000 lines of Kotlin across 70 source files, including roughly 1,400 lines of tests. A large share of the app's lines are inline translations - every user-facing text carries all 19 languages right where it's used.
 
 ## Changelog
