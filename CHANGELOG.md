@@ -1,6 +1,13 @@
 # Changelog
 
 
+## v0.8.0 - 2026-11-26 (versionCode 119)
+- SW102_BT: Diagnostics is back in the menu with the "Actual errors" tile only - the current error and the list of all error codes with descriptions. The rest of Diagnostics stays hidden in this mode.
+
+## v0.7.9 - 2026-11-26 (versionCode 118)
+- SW102_BT: the SW102 shows "PHONE PROGRAMMING" every time a settings screen is opened, not only the first time.
+- SW102_BT: saving settings waits longer for the controller's reply (8 s), and the no-reply message mentions the Bluetooth connection instead of the cable.
+
 ## v0.7.8 - 2026-11-26 (versionCode 117)
 - New connection type "SW102_BT" (Settings > Connection type): connects over Bluetooth to an SW102 display with SW102_BAF firmware 0.2.8 or newer. The SW102 keeps controlling the bike; the app shows the Cockpit from the display's data and works as a second set of buttons (assist level, light, Normal/Sport, STREET/RACE). The controller type (OEM / BBS-FW) is taken from the SW102.
 - SW102_BT: controller settings (OEM and BBS-FW) are read and written through the display - the SW102 shows "PHONE PROGRAMMING", plus "SAVING DATA" while saving. Settings are read the first time a settings screen is opened; a green tile shows the read in progress. If the SW102 "Controller" setting does not match the controller, a message is shown and Read/Write stay off.
