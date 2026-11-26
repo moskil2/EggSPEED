@@ -308,6 +308,13 @@ As of v0.5.8: about 21,000 lines of Kotlin across 70 source files, including rou
 
 ## Changelog
 
+## v0.7.8 - 2026-11-26 (versionCode 117)
+- New connection type "SW102_BT" (Settings > Connection type): connects over Bluetooth to an SW102 display with SW102_BAF firmware 0.2.8 or newer. The SW102 keeps controlling the bike; the app shows the Cockpit from the display's data and works as a second set of buttons (assist level, light, Normal/Sport, STREET/RACE). The controller type (OEM / BBS-FW) is taken from the SW102.
+- SW102_BT: controller settings (OEM and BBS-FW) are read and written through the display - the SW102 shows "PHONE PROGRAMMING", plus "SAVING DATA" while saving. Settings are read the first time a settings screen is opened; a green tile shows the read in progress. If the SW102 "Controller" setting does not match the controller, a message is shown and Read/Write stay off.
+- SW102_BT: Disconnect only closes the Bluetooth link - light and assist level stay as set on the SW102.
+- SW102_BT: STREET/RACE tables are programmed in the SW102 menu; the Assist Levels screen shows the RACE state and table (view only).
+- SW102_BT: Fast refresh, PROTECT and Diagnostics are hidden in this mode; tapping the error icon on the Cockpit shows the error description.
+
 ## v0.7.5 - 2026-11-18 (versionCode 114)
 - Battery: new "Battery capacity calculation" screen (button at the bottom of the Battery tab) - estimates the battery's real capacity from charge cycles. A cycle starts when the Cockpit is opened with a full battery and ends at the next full charge; the charge level is read from the resting voltage. Cycles shallower than 20%, or with riding without the app, are listed but not used. Shows the estimate (Wh ± range, Ah), the cycle history and a "Copy to CAPACITY" button. Off by default.
 - Battery SAG Measurement moved from the menu to a button at the bottom of the Battery tab; Back returns to Battery.
