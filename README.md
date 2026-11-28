@@ -14,6 +14,8 @@
   <a href="https://play.google.com/store/apps/details?id=app.spotrobotics.eggspeed">Download</a>
   &nbsp;|&nbsp;
   <a href="https://spotrobotics.app/support/">Support</a>
+  &nbsp;|&nbsp;
+  <a href="https://spotrobotics.app/eggspeed/EggSPEED_Manual_v0.8.0.pdf">Manual</a>
 </p>
 
 <p align="center">
