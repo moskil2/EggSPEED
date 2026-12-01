@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  A modern Android app for Bafang BBS01 / BBS02 / BBSHD mid-drive controllers, talking directly to the controller over UART (USB OTG programming cable or a <a href="https://github.com/moskil2/UART-BT-Konwerter">Bluetooth UART bridge</a>), now supporting both factory OEM Bafang firmware and <a href="https://github.com/danielnilsson9/bbs-fw">bbs-fw</a>, switchable in Settings.
+  A modern Android app for Bafang BBS01 / BBS02 / BBSHD mid-drive controllers, talking directly to the controller over UART (USB OTG programming cable or a <a href="https://github.com/moskil2/UART-BT-Konwerter">Bluetooth UART bridge</a>, or through an SW102 display running <a href="https://github.com/moskil2/SW102_BAFANG_CUSTOM_FIRMWARE">SW102 custom firmware</a>), now supporting both factory OEM Bafang firmware and <a href="https://github.com/danielnilsson9/bbs-fw">bbs-fw</a>, switchable in Settings.
 </p>
 
 <p align="center">
@@ -48,6 +48,7 @@
 
 ### Connection
 - USB OTG connection to Bafang BBS01/BBS02/BBSHD controller via a Bafang programming cable, or Bluetooth via a BT-06/HC-06 module on a UART-BT converter ([build notes](https://github.com/moskil2/UART-BT-Konwerter))
+- SW102_BT: Bluetooth connection to an SW102 display with SW102_BAF firmware 0.2.8 or newer - the display keeps controlling the bike, the app shows the Cockpit from the display's data, works as a second set of buttons, and reads/writes controller settings through the display
 - Connection status states: disconnected / searching / identifying / connected / error, with live status text
 - One-tap Connect/Disconnect, with a quick "Go to Cockpit" shortcut once connected
 - Automatic reconnect after a dropped connection during riding, with a "Connecting…" badge and a failure indicator after max retries
@@ -177,7 +178,7 @@ The bbs-fw counterpart of STREET/RACE - built into the firmware itself, so nothi
 
 ### Settings
 - Firmware type switch (see above)
-- Connection type: USB OTG Wire or Bluetooth (pick the paired module from a list; the Bluetooth permission is requested only when Bluetooth is chosen)
+- Connection type: USB OTG Wire, Bluetooth (pick the paired module from a list; the Bluetooth permission is requested only when Bluetooth is chosen) or SW102_BT (search for the SW102 display and pick it from a list, no pairing needed)
 - Fast Cockpit refresh toggle (experimental, shorter telemetry polling)
 - GPS Speed toggle (phone-GPS speed annotation on Cockpit, location permission requested on enable)
 - Units toggle (km/h/mph)
@@ -214,6 +215,8 @@ or use one of the cheap Chinese equivalents, which work just as well.
 
 Or, instead of the cable, a Bluetooth UART bridge: a BT-06/HC-06 module set to 1200 baud on a small UART-BT converter plugged into the controller's display connector - see the [UART-BT converter repository](https://github.com/moskil2/UART-BT-Konwerter).
 
+Or an SW102 display with SW102_BAF firmware 0.2.8 or newer ([firmware and install guide](https://github.com/moskil2/SW102_BAFANG_CUSTOM_FIRMWARE)) - no cable or extra module needed.
+
 ## How to connect the app to your controller
 
 For a step-by-step guide on setting up EggSPEED with your Bafang BBS controller, see:
@@ -224,10 +227,10 @@ For a step-by-step guide on setting up EggSPEED with your Bafang BBS controller,
 - ✅ **Progress: 100%** - Bluetooth remote/button control - Vol+/Vol- map to assist level/light/PROTECT/STREET-RACE (Play/Pause/Next/Previous can't be reliably captured - Android always routes them to the phone's default media app instead)
   <br><img src="screenshots/20.jpg" width="140" alt="Bluetooth handlebar remote/button controller" />
 
-- **Progress: 100%** - SW102 display support (modified firmware) - EggRider-style features without the EggRider price tag - **[Project repository on GitHub](https://github.com/moskil2/SW102_BAFANG_OSF)**
+- ✅ **Progress: 100%** - SW102 display support (modified firmware) - EggRider-style features without the EggRider price tag - **[Project repository on GitHub](https://github.com/moskil2/SW102_BAFANG_CUSTOM_FIRMWARE)**
   <br><a href="https://www.youtube.com/watch?v=YrcN-K4wGN4"><img src="https://img.youtube.com/vi/YrcN-K4wGN4/maxresdefault.jpg" width="480" alt="SW102 demo video" /><br />▶️ Watch SW102 demo video</a>
   <br><a href="https://www.youtube.com/watch?v=5AYkMf7aeTs"><img src="https://img.youtube.com/vi/5AYkMf7aeTs/maxresdefault.jpg" width="480" alt="SW102 + EggSPEED connection video" /><br />▶️ Watch video: connecting SW102 to EggSPEED</a>
-  <br><img src="screenshots/sw102_boot.jpg" height="230" alt="SW102 boot screen (v0.1.2)" /> <img src="screenshots/sw102_cockpit_a.jpg" height="230" alt="SW102 cockpit screen" /> <img src="screenshots/sw102_data_screen.jpg" height="230" alt="SW102 data screen" /> <img src="screenshots/sw102_menu_top.jpg" height="230" alt="SW102 menu, top level" />
+  <br><img src="screenshots/sw102_boot.jpg" height="230" alt="SW102 boot screen" /> <img src="screenshots/sw102_cockpit_a.jpg" height="230" alt="SW102 cockpit screen" /> <img src="screenshots/sw102_data_screen.jpg" height="230" alt="SW102 data screen" /> <img src="screenshots/sw102_menu_top.jpg" height="230" alt="SW102 menu, top level" />
 
 - ✅ **Progress: 100%** - STREET and RACE dual assist-profile modes for OEM Bafang controllers - switch between two full sets of 10 assist levels on the fly, the EggRider Road/Offroad equivalent
   <br><img src="screenshots/21.jpg" width="140" alt="STREET/RACE assist levels screen" />
@@ -266,6 +269,7 @@ Every write goes through two safety layers before anything is sent:
 ### Core features
 - USB OTG connection (Bafang programming cable, UART 1200 baud 8N1; DTR/RTS asserted on OEM only - bbs-fw's own official tool never touches them)
 - Bluetooth connection (Bluetooth Classic SPP to a BT-06/HC-06 module on a UART-BT converter, 1200 baud)
+- SW102_BT connection (Bluetooth Low Energy to an SW102 display; the display stays the controller's UART master and passes settings reads/writes through)
 - Controller identification (OEM: manufacturer, model, HW/FW versions, voltage, max current; bbs-fw: firmware version, config format version, controller type)
 - Full configuration read and write: OEM Basic / Pedal Assist / Throttle, or bbs-fw System / Assist Levels
 - Live dashboard: speed (wheel RPM × circumference), battery %, power W (estimated on OEM, real ADC reading on bbs-fw), brake
@@ -282,7 +286,7 @@ EggSPEED is a Kotlin / Jetpack Compose Android app (Gradle project, Android 8.0+
 ## Architecture
 
 Roughly, from the bottom up:
-- **Serial layer** - USB OTG UART (usb-serial-for-android), 1200 baud 8N1; DTR/RTS asserted on OEM only; or Bluetooth Classic SPP (RFCOMM) to a UART-BT bridge - both behind one transport interface
+- **Serial layer** - USB OTG UART (usb-serial-for-android), 1200 baud 8N1; DTR/RTS asserted on OEM only; or Bluetooth Classic SPP (RFCOMM) to a UART-BT bridge, or Bluetooth Low Energy to an SW102 display (settings traffic tunneled through the display) - all behind one transport interface
 - **Protocol layer** - pure Kotlin, no Android dependency; one implementation per firmware (OEM Bafang, bbs-fw) sharing the checksum and the telemetry polling loop
 - **Profiles** - OEM profiles as `.ini` compatible with the factory Bafang Configuration Tool; bbs-fw profiles as Base64 of the config bytes sent over the wire, tagged with a firmware marker and a config-version check
 - **Trip recorder** - saves finished trips to a local history
@@ -307,7 +311,7 @@ Roughly, from the bottom up:
 
 ## Code size
 
-As of v0.7.8: about 29,000 lines of Kotlin across 90 source files, including roughly 1,800 lines of tests.
+As of v0.8.0: about 29,000 lines of Kotlin across 90 source files, including roughly 1,800 lines of tests.
 
 As of v0.5.8: about 21,000 lines of Kotlin across 70 source files, including roughly 1,400 lines of tests. A large share of the app's lines are inline translations - every user-facing text carries all 19 languages right where it's used.
 
