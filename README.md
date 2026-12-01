@@ -224,8 +224,9 @@ For a step-by-step guide on setting up EggSPEED with your Bafang BBS controller,
 - ✅ **Progress: 100%** - Bluetooth remote/button control - Vol+/Vol- map to assist level/light/PROTECT/STREET-RACE (Play/Pause/Next/Previous can't be reliably captured - Android always routes them to the phone's default media app instead)
   <br><img src="screenshots/20.jpg" width="140" alt="Bluetooth handlebar remote/button controller" />
 
-- **Progress: 60%** - SW102 display support (modified firmware) - EggRider-style features without the EggRider price tag - **[Project repository on GitHub](https://github.com/moskil2/SW102_BAFANG_OSF)**
+- **Progress: 100%** - SW102 display support (modified firmware) - EggRider-style features without the EggRider price tag - **[Project repository on GitHub](https://github.com/moskil2/SW102_BAFANG_OSF)**
   <br><a href="https://www.youtube.com/watch?v=YrcN-K4wGN4"><img src="https://img.youtube.com/vi/YrcN-K4wGN4/maxresdefault.jpg" width="480" alt="SW102 demo video" /></a>
+  <br><a href="https://www.youtube.com/watch?v=5AYkMf7aeTs"><img src="https://img.youtube.com/vi/5AYkMf7aeTs/maxresdefault.jpg" width="480" alt="SW102 + EggSPEED connection video" /></a>
   <br><img src="screenshots/sw102_boot.jpg" height="230" alt="SW102 boot screen (v0.1.2)" /> <img src="screenshots/sw102_cockpit_a.jpg" height="230" alt="SW102 cockpit screen" /> <img src="screenshots/sw102_data_screen.jpg" height="230" alt="SW102 data screen" /> <img src="screenshots/sw102_menu_top.jpg" height="230" alt="SW102 menu, top level" />
 
 - ✅ **Progress: 100%** - STREET and RACE dual assist-profile modes for OEM Bafang controllers - switch between two full sets of 10 assist levels on the fly, the EggRider Road/Offroad equivalent
