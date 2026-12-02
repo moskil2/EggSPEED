@@ -1,6 +1,16 @@
 # Changelog
 
 
+## v0.8.2 - 2026-12-02 (versionCode 121)
+- SW102_BT: Test mode is back in Diagnostics.
+- Landscape cockpits: the battery percentage is no longer cut off, and the Cockpit is centered on the screen.
+
+## v0.8.1 - 2026-12-02 (versionCode 120)
+- New cockpit styles Landscape Classic and Landscape Analog for holding the phone horizontally - the app stays in portrait, the Cockpit is drawn sideways. Landscape Classic is digital, in all app languages, with Light mode and Large digits; Landscape Analog uses the Sport Classic gauges, dark only.
+- Connect: when connected, the green ring has two 90° segments. After tapping Disconnect the screen shows "Disconnecting…" and the button is greyed out until the connection is closed.
+- Settings > Connection: a link under each option - a programming cable search on Amazon (USB OTG Wire), the Bluetooth module build guide (Bluetooth), the SW102 firmware (SW102_BT).
+- Trip Options: "Auto trip reset after connection to Bafang controller" (was "...to engine").
+
 ## v0.8.0 - 2026-11-26 (versionCode 119)
 - SW102_BT: Diagnostics is back in the menu with the "Actual errors" tile only - the current error and the list of all error codes with descriptions. The rest of Diagnostics stays hidden in this mode.
 

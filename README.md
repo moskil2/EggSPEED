@@ -70,10 +70,11 @@
 - Built-in "Test mode" forcing extreme values across the Cockpit layout for visual verification
 
 ### Cockpit styles
-- Seven Cockpit looks to choose in Settings > Cockpit; Default stays active after install
-- Default: the classic digital Cockpit - the only one with Light mode, High contrast and Large digits
+- Nine Cockpit looks to choose in Settings > Cockpit; Default stays active after install
+- Default: the classic digital Cockpit - the only one with High contrast; Light mode and Large digits work on Default and Landscape Classic
 - Six analog styles (dark only): Sport Classic, Modern Performance, Technical Instrument, Modern Minimalist, Dark Cockpit and Outdoor
 - Modern Minimalist, Dark Cockpit and Outdoor add a speed chart for the current TRIP: the line shows your speed along the trip, the dashed line the TRIP average; it resets together with TRIP
+- Two landscape styles for holding the phone horizontally (the app stays in portrait, the Cockpit is drawn sideways): Landscape Classic (digital, light or dark) and Landscape Analog (Sport Classic gauges, dark only)
 
 <table align="center">
   <tr>
@@ -86,6 +87,17 @@
     <td><img src="screenshots/cockpit_modern_minimalist.jpg" width="140" alt="Modern Minimalist cockpit style with the trip speed chart" /></td>
     <td><img src="screenshots/cockpit_dark_cockpit.jpg" width="140" alt="Dark Cockpit style with the trip speed chart" /></td>
     <td><img src="screenshots/cockpit_outdoor.jpg" width="140" alt="Outdoor cockpit style with the trip speed chart" /></td>
+  </tr>
+</table>
+
+<table align="center">
+  <tr>
+    <td><img src="screenshots/cockpit_landscape_classic.jpg" width="380" alt="Landscape Classic cockpit style, dark" /></td>
+    <td><img src="screenshots/cockpit_landscape_classic_light.jpg" width="380" alt="Landscape Classic cockpit style, light" /></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/cockpit_landscape_analog.jpg" width="380" alt="Landscape Analog cockpit style" /></td>
+    <td></td>
   </tr>
 </table>
 
@@ -316,6 +328,16 @@ As of v0.8.0: about 29,000 lines of Kotlin across 90 source files, including rou
 As of v0.5.8: about 21,000 lines of Kotlin across 70 source files, including roughly 1,400 lines of tests. A large share of the app's lines are inline translations - every user-facing text carries all 19 languages right where it's used.
 
 ## Changelog
+
+## v0.8.2 - 2026-12-02 (versionCode 121)
+- SW102_BT: Test mode is back in Diagnostics.
+- Landscape cockpits: the battery percentage is no longer cut off, and the Cockpit is centered on the screen.
+
+## v0.8.1 - 2026-12-02 (versionCode 120)
+- New cockpit styles Landscape Classic and Landscape Analog for holding the phone horizontally - the app stays in portrait, the Cockpit is drawn sideways. Landscape Classic is digital, in all app languages, with Light mode and Large digits; Landscape Analog uses the Sport Classic gauges, dark only.
+- Connect: when connected, the green ring has two 90° segments. After tapping Disconnect the screen shows "Disconnecting…" and the button is greyed out until the connection is closed.
+- Settings > Connection: a link under each option - a programming cable search on Amazon (USB OTG Wire), the Bluetooth module build guide (Bluetooth), the SW102 firmware (SW102_BT).
+- Trip Options: "Auto trip reset after connection to Bafang controller" (was "...to engine").
 
 ## v0.8.0 - 2026-11-26 (versionCode 119)
 - SW102_BT: Diagnostics is back in the menu with the "Actual errors" tile only - the current error and the list of all error codes with descriptions. The rest of Diagnostics stays hidden in this mode.
