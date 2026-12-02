@@ -92,11 +92,11 @@
 
 <table align="center">
   <tr>
-    <td><img src="screenshots/cockpit_landscape_classic.jpg" width="380" alt="Landscape Classic cockpit style, dark" /></td>
-    <td><img src="screenshots/cockpit_landscape_classic_light.jpg" width="380" alt="Landscape Classic cockpit style, light" /></td>
+    <td><img src="screenshots/cockpit_landscape_classic.jpg" width="303" alt="Landscape Classic cockpit style, dark" /></td>
+    <td><img src="screenshots/cockpit_landscape_classic_light.jpg" width="303" alt="Landscape Classic cockpit style, light" /></td>
   </tr>
   <tr>
-    <td><img src="screenshots/cockpit_landscape_analog.jpg" width="380" alt="Landscape Analog cockpit style" /></td>
+    <td><img src="screenshots/cockpit_landscape_analog.jpg" width="303" alt="Landscape Analog cockpit style" /></td>
     <td></td>
   </tr>
 </table>
