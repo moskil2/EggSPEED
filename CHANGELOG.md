@@ -1,6 +1,15 @@
 # Changelog
 
 
+## v0.8.4 - 2026-12-04 (versionCode 123)
+- SW102_BT with SW102_BAF firmware 0.3.2 or newer: the Cockpit shows ODO, TRIP, AVG and ACT Wh/km, range and average speed calculated by the SW102 (as on its screen). The app's own odometer, trip, average speed and trip recorder are paused in this mode. TRIP and average speed are reset on the SW102, so their reset icons and Trip Options are hidden.
+- SW102_BT: tap TRIP in the Cockpit to see the current trip read from the SW102, refreshed every 3 s while the window is open.
+- SW102_BT: the Trip tab shows trips from the SW102. "Import from SW102" fetches only trips not yet in the app (a trip is saved on the SW102 after Trip reset on the display), with no limit on the number of stored trips. The SW102 has no clock, so the trip date can be set by hand; the import date is shown next to it. Values the SW102 does not record are shown as "-".
+- SW102_BT with older SW102 firmware works as in 0.8.3; the Trip tab shows that trip import needs firmware 0.3.2.
+
+## v0.8.3 - 2026-12-03 (versionCode 122)
+- Default cockpit (portrait): tiles, buttons and the active assist level are framed like Landscape Classic.
+
 ## v0.8.2 - 2026-12-02 (versionCode 121)
 - SW102_BT: Test mode is back in Diagnostics.
 - Landscape cockpits: the battery percentage is no longer cut off, and the Cockpit is centered on the screen.
