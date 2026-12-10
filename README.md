@@ -258,7 +258,7 @@ For a step-by-step guide on setting up EggSPEED with your Bafang BBS controller,
 
 - **Progress: 0%** - Programming CAN-bus controllers via the Varstrom cable
   <br><img src="screenshots/varstrom_can_cable.jpg" width="140" alt="Varstrom USB programming cable for Bafang CAN-bus controllers" />
-  <br><sub>Photo: Varstrom - <a href="https://www.amazon.co.uk/dp/B0FK2BTS6R">Varstrom CAN-bus programming cable</a></sub>
+  <br><sub>Varstrom - <a href="https://www.amazon.co.uk/dp/B0FK2BTS6R">Varstrom CAN-bus programming cable</a></sub>
 
 ## Safety model
 
