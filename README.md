@@ -256,6 +256,8 @@ For a step-by-step guide on setting up EggSPEED with your Bafang BBS controller,
 - ✅ **Progress: 100%** - Selectable cockpit styles - three new looks (Sport Classic, Modern Performance, Technical Instrument) to choose in Settings; the current cockpit stays the default
   <br><img src="screenshots/cockpit_styles.jpg" width="480" alt="Three new cockpit styles: Sport Classic, Modern Performance, Technical Instrument" />
 
+- **Progress: 0%** - Programming CAN-bus controllers via the Varstrom cable
+
 ## Safety model
 
 EggSPEED can read from and write to the controller's configuration - it is no longer read-only, on either firmware. It never flashes firmware, and firmware flashing is not planned at all. On OEM Bafang, commands sent to the controller fall into four categories:
