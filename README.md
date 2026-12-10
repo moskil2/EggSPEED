@@ -257,6 +257,8 @@ For a step-by-step guide on setting up EggSPEED with your Bafang BBS controller,
   <br><img src="screenshots/cockpit_styles.jpg" width="480" alt="Three new cockpit styles: Sport Classic, Modern Performance, Technical Instrument" />
 
 - **Progress: 0%** - Programming CAN-bus controllers via the Varstrom cable
+  <br><img src="screenshots/varstrom_can_cable.jpg" width="140" alt="Varstrom USB programming cable for Bafang CAN-bus controllers" />
+  <br><sub>Photo: Varstrom - <a href="https://www.amazon.co.uk/dp/B0FK2BTS6R">Varstrom CAN-bus programming cable</a></sub>
 
 ## Safety model
 
