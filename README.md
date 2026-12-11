@@ -87,6 +87,7 @@
     <td><img src="screenshots/cockpit_modern_minimalist.jpg" width="140" alt="Modern Minimalist cockpit style with the trip speed chart" /></td>
     <td><img src="screenshots/cockpit_dark_cockpit.jpg" width="140" alt="Dark Cockpit style with the trip speed chart" /></td>
     <td><img src="screenshots/cockpit_outdoor.jpg" width="140" alt="Outdoor cockpit style with the trip speed chart" /></td>
+    <td><img src="screenshots/cockpit_data_graphs.jpg" width="140" alt="Data Graphs cockpit style" /></td>
   </tr>
 </table>
 
