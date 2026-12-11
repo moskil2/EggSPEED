@@ -1,6 +1,10 @@
 # Changelog
 
 
+## v0.8.5 - 2026-12-11 (versionCode 124)
+- New cockpit style Data Graphs (dark only): digital speed and five live charts - power, current, voltage, speed and Wh/km (ACT, energy per distance). Chart range 1 min, 5 min, 15 min, 30 min, 1 h or 3 h, scales adjust automatically. A slider moves a vertical line across all charts: the value tiles show the values at the line for 5 s, and the line hides after 30 s. No assist level bar, to leave more room for the charts.
+- Data Graphs: while this style is selected, the last 3 h of riding are saved in the app and kept after it is closed. Time without a connection is skipped and marked with a thin vertical line. A small blue button resets the charts (with confirmation).
+
 ## v0.8.4 - 2026-12-04 (versionCode 123)
 - SW102_BT with SW102_BAF firmware 0.3.2 or newer: the Cockpit shows ODO, TRIP, AVG and ACT Wh/km, range and average speed calculated by the SW102 (as on its screen). The app's own odometer, trip, average speed and trip recorder are paused in this mode. TRIP and average speed are reset on the SW102, so their reset icons and Trip Options are hidden.
 - SW102_BT: tap TRIP in the Cockpit to see the current trip read from the SW102, refreshed every 3 s while the window is open.
