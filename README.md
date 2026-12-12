@@ -335,6 +335,12 @@ As of v0.5.8: about 21,000 lines of Kotlin across 70 source files, including rou
 
 ## Changelog
 
+## v0.8.6 - 2026-12-12 (versionCode 125)
+- Data Graphs: new PAS tile between Light and Brake. The assist level is now saved with the charts, so while the slider is used the tile shows the PAS at the line ("--" where there is no data).
+- Data Graphs: green "E" button exports the whole recording (up to 3 h) to a CSV file (semicolon between columns, dot as decimal separator) and opens the Android share window. Columns: time, power, current, voltage, speed, Wh/km, PAS and a gap mark.
+- Data Graphs: numbers and units in the value tiles are white, with the tile border in the chart color (easier to read in sunlight). Less empty space above the speed and the charts, lower 1m-3h buttons.
+- Data Graphs: after this update the charts start empty (new recording format with PAS).
+
 ## v0.8.5 - 2026-12-11 (versionCode 124)
 - New cockpit style Data Graphs (dark only): digital speed and five live charts - power, current, voltage, speed and Wh/km (ACT, energy per distance). Chart range 1 min, 5 min, 15 min, 30 min, 1 h or 3 h, scales adjust automatically. A slider moves a vertical line across all charts: the value tiles show the values at the line for 5 s, and the line hides after 30 s. No assist level bar, to leave more room for the charts.
 - Data Graphs: while this style is selected, the last 3 h of riding are saved in the app and kept after it is closed. Time without a connection is skipped and marked with a thin vertical line. A small blue button resets the charts (with confirmation).
